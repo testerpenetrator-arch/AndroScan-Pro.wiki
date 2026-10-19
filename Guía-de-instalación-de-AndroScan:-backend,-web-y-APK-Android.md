@@ -461,15 +461,3 @@ Se recomienda completar los pasos en este orden:
     Probar el flujo de carga y comprobar los logs.
 
     Configurar y verificar el sandbox antes de confiar en los resultados de análisis.
-
-Recomendación final: conviene empezar por los pasos 1 a 5 y confirmar que la API funciona antes de dedicar tiempo a compilar los clientes. Si aparece un error, debe copiarse el comando ejecutado y el mensaje completo; así podrá resolverse el problema concreto sin rehacer todo el montaje.
-🔧 Cambios aplicados en esta redacción
-Antes (2ª persona)	Ahora (3ª persona / impersonal)
-"Vamos a montar"	"La presente guía describe el montaje"
-"Te recomiendo"	"Se recomienda" / "conviene"
-"Puedes usar"	"Puede utilizarse" / "pueden utilizarse"
-"Abre" / "Ejecuta" / "Pulsa"	"Se abre" / "Se ejecuta" / "Se pulsa"
-"Debes configurar"	"Debe configurarse"
-"Si recibes un error"	"Si se recibe un error"
-"Tu equipo" / "tu usuario"	"el equipo" / "el usuario"
-"Copia aquí"	"debe copiarse"
